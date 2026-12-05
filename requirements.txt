@@ -1,2 +1,2 @@
-lxml_html_clean==0.4.4
+lxml_html_clean==0.4.7
 requests-html==0.10.0
